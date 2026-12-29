@@ -1,4 +1,6 @@
 import type { ReactNode } from 'react';
+import { Navbar } from '../../organisms/Navbar/Navbar';
+import { Sidebar } from '../../organisms/Sidebar/Sidebar';
 import './DashboardLayout.scss';
 
 type Props = {
@@ -8,15 +10,15 @@ type Props = {
 export function DashboardLayout({ children }: Props) {
   return (
     <div className="layout">
-      <header className="layout__navbar">LaVaca</header>
+      <Navbar />
       <div className="layout__body">
-        <aside className="layout__sidebar">
-          <nav aria-label="Navegación principal" className="stack-sm">
-            <a href="/vacas">Mis vacas</a>
-            <span className="text-muted">Aportes (pronto)</span>
-            <span className="text-muted">Perfil (pronto)</span>
-          </nav>
-        </aside>
+        <Sidebar
+          items={[
+            { label: 'Mis vacas', to: '/vacas' },
+            { label: 'Aportes (pronto)' },
+            { label: 'Perfil (pronto)' },
+          ]}
+        />
         <main className="layout__main">{children}</main>
       </div>
     </div>
