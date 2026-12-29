@@ -1,5 +1,5 @@
 import { Button } from '../../atoms/Button/Button';
-import { Chip } from '../../atoms/Chip/Chip';
+import { MemberChip } from '../../molecules/MemberChip/MemberChip';
 import { VacaProgress } from '../../molecules/VacaProgress/VacaProgress';
 import './VacaCard.scss';
 
@@ -19,7 +19,7 @@ export function VacaCard({ id, nombre, recaudado, meta, integrantes, onAportar }
       <VacaProgress recaudado={recaudado} meta={meta} />
       <div className="vaca-card__chips">
         {integrantes.map((nombreIntegrante) => (
-          <Chip key={nombreIntegrante}>{nombreIntegrante}</Chip>
+          <MemberChip key={nombreIntegrante} name={nombreIntegrante} />
         ))}
       </div>
       <Button onClick={() => onAportar?.(id)}>Aportar</Button>
