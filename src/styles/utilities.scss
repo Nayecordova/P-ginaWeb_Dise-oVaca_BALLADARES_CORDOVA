@@ -21,6 +21,20 @@
   gap: var(--space-4);
 }
 
+@media (max-width: 480px) {
+  .container {
+    width: calc(100% - var(--space-4));
+  }
+
+  .grid-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .stack-md {
+    gap: var(--space-3);
+  }
+}
+
 .text-muted {
   color: var(--color-muted);
 }
