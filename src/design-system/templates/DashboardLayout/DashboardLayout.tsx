@@ -16,7 +16,7 @@ export function DashboardLayout({ children }: Props) {
           items={[
             { label: 'Mis vacas', to: '/vacas' },
             { label: 'Aportes', to: '/aportes' },
-            { label: 'Perfil (pronto)' },
+            { label: 'Perfil', to: '/perfil' },
           ]}
         />
         <main className="layout__main">{children}</main>
