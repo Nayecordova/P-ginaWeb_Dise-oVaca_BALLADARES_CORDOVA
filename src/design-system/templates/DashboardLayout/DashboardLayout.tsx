@@ -15,7 +15,7 @@ export function DashboardLayout({ children }: Props) {
         <Sidebar
           items={[
             { label: 'Mis vacas', to: '/vacas' },
-            { label: 'Aportes (pronto)' },
+            { label: 'Aportes', to: '/aportes' },
             { label: 'Perfil (pronto)' },
           ]}
         />
