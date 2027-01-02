@@ -1,5 +1,5 @@
 import { Navigate, Route, Routes } from 'react-router-dom';
-import { VacasListPage } from '../modules/vacas/pages/vacas-list/VacasListPage';
+import { VacasRoutes } from '../modules/vacas/vacas.routes';
 import { LoginPage } from '../modules/auth/pages/LoginPage';
 import { RegisterPage } from '../modules/auth/pages/RegisterPage';
 
@@ -9,7 +9,7 @@ export function AppRouter() {
       <Route path="/" element={<Navigate to="/login" replace />} />
       <Route path="/login" element={<LoginPage />} />
       <Route path="/registro" element={<RegisterPage />} />
-      <Route path="/vacas" element={<VacasListPage />} />
+      <Route path="/vacas/*" element={<VacasRoutes />} />
       <Route path="*" element={<Navigate to="/login" replace />} />
     </Routes>
   );

@@ -20,3 +20,7 @@ export async function login(credentials: LoginCredentials): Promise<User> {
 export function register(data: RegisterData): Promise<User> {
   return apiRequest<User>('/users/register', { method: 'POST', body: data });
 }
+
+export function getCurrentUser(): User | null {
+  return JSON.parse(localStorage.getItem('lavaca-user') ?? 'null');
+}
